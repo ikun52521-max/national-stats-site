@@ -1,0 +1,137 @@
+/* Aldoria National Statistics Office — visual identity.
+   Deep teal on warm paper, serif display type for headings, system sans
+   for data. One accent (amber) for highlights, generous spacing, and a
+   layout that collapses to a single column on a phone. */
+
+:root {
+  --teal: #0f766e;
+  --teal-dark: #0b4f4a;
+  --teal-ink: #17323a;
+  --paper: #f7f5ef;
+  --card: #ffffff;
+  --line: #d9e2e2;
+  --muted: #5d7076;
+  --amber: #d97706;
+  --rose: #be123c;
+  --radius: 10px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--teal-ink);
+  font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+
+h1, h2 { font-family: Georgia, "Times New Roman", serif; color: var(--teal-dark); }
+h1 { font-size: 34px; margin: 0 0 8px; line-height: 1.15; }
+h2 { font-size: 21px; margin: 0 0 6px; }
+.lede { font-size: 17px; color: #33474e; max-width: 760px; margin: 0; }
+
+.site-header { background: var(--teal-dark); color: #fff; }
+.header-inner { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-top: 18px; padding-bottom: 18px; }
+.brand { display: flex; gap: 14px; align-items: center; text-decoration: none; color: #fff; }
+.brand-mark {
+  width: 46px; height: 46px; flex: none; border-radius: 8px;
+  background: var(--amber); color: #fff; display: grid; place-items: center;
+  font: 700 26px Georgia, serif;
+}
+.brand-name { display: block; font: 700 19px Georgia, serif; line-height: 1.2; }
+.brand-sub { display: block; font-size: 13px; opacity: 0.85; }
+.header-updated { margin: 0; font-size: 13px; opacity: 0.85; white-space: nowrap; }
+
+.site-nav { background: var(--teal); }
+.nav-inner { display: flex; flex-wrap: wrap; gap: 2px; }
+.nav-link {
+  color: #e6f2f0; text-decoration: none; padding: 11px 14px; font-size: 15px;
+  border-bottom: 3px solid transparent;
+}
+.nav-link:hover { background: rgba(255, 255, 255, 0.1); }
+.nav-link.active { border-bottom-color: var(--amber); color: #fff; font-weight: 600; }
+
+main.wrap { padding-top: 28px; padding-bottom: 40px; }
+.page-head { margin-bottom: 22px; }
+
+.kpi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 18px; }
+.kpi {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 16px 18px; text-decoration: none; color: inherit; display: block;
+  border-top: 4px solid var(--teal);
+}
+.kpi:hover { border-color: var(--teal); }
+.kpi-label { display: block; font-size: 13px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+.kpi-value { display: block; font: 700 30px Georgia, serif; color: var(--teal-dark); margin: 4px 0 2px; }
+.kpi-sub { display: block; font-size: 13px; color: var(--muted); }
+
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-bottom: 18px; }
+.card {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 20px 22px; margin-bottom: 18px;
+}
+.two-col .card { margin-bottom: 0; }
+.card-note { color: var(--muted); font-size: 14px; margin: 0 0 12px; }
+.card p { margin: 0 0 12px; }
+.card p:last-child { margin-bottom: 0; }
+canvas { width: 100%; display: block; }
+
+.source { font-size: 13px; color: var(--muted); margin: 10px 0 0; }
+.data-table { width: 100%; border-collapse: collapse; font-size: 14px; margin-top: 6px; }
+.data-table caption { text-align: left; font-size: 13px; color: var(--muted); padding-bottom: 8px; }
+.data-table th, .data-table td { padding: 8px 10px; border-bottom: 1px solid var(--line); text-align: right; }
+.data-table th:first-child, .data-table td:first-child { text-align: left; }
+.data-table thead th { background: #eef3f2; color: var(--teal-dark); font-size: 13px; }
+.data-table tbody tr:hover { background: #f4f8f7; }
+
+.release-list { list-style: none; margin: 0 0 14px; padding: 0; }
+.release-list li { display: flex; gap: 12px; align-items: baseline; padding: 9px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+.release-list li:last-child { border-bottom: 0; }
+.rel-date { color: var(--muted); font-size: 13px; white-space: nowrap; }
+.rel-tag { margin-left: auto; font-size: 12px; background: #eef3f2; color: var(--teal-dark); border-radius: 20px; padding: 2px 9px; white-space: nowrap; }
+.release-list a { color: var(--teal-dark); }
+
+.btn {
+  display: inline-block; background: var(--teal); color: #fff; text-decoration: none;
+  padding: 9px 16px; border-radius: 6px; font-size: 15px;
+}
+.btn:hover { background: var(--teal-dark); }
+
+.social-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.social-item { border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; }
+.social-label { display: block; font-size: 13px; color: var(--muted); }
+.social-value { display: block; font: 700 22px Georgia, serif; color: var(--teal-dark); margin: 3px 0; }
+.social-change { display: block; font-size: 13px; color: var(--teal); }
+.social-source { display: block; font-size: 12px; color: var(--muted); margin-top: 4px; }
+
+.legend { list-style: none; margin: 12px 0 0; padding: 0; font-size: 14px; }
+.legend li { padding: 3px 0; display: flex; align-items: center; gap: 8px; }
+.swatch { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
+
+.region-list { list-style: none; margin: 0 0 12px; padding: 0; }
+.region-list li { margin-bottom: 8px; }
+.region-btn {
+  width: 100%; text-align: left; background: #f4f8f7; border: 1px solid var(--line);
+  border-radius: 8px; padding: 10px 14px; cursor: pointer; font: inherit; color: inherit;
+}
+.region-btn:hover { border-color: var(--teal); background: #eaf3f1; }
+.region-btn strong { display: block; color: var(--teal-dark); }
+.region-btn span { font-size: 13px; color: var(--muted); }
+.region-detail { font-size: 15px; background: #fff8e6; border-left: 4px solid var(--amber); padding: 10px 14px; border-radius: 0 6px 6px 0; }
+
+.site-footer { background: var(--teal-ink); color: #cfe0dd; font-size: 14px; padding: 26px 0 34px; }
+.site-footer p { margin: 0 0 8px; }
+.site-footer strong { color: #fff; }
+
+@media (max-width: 760px) {
+  h1 { font-size: 26px; }
+  .kpi-grid, .two-col, .social-grid { grid-template-columns: 1fr; }
+  .header-inner { flex-direction: column; align-items: flex-start; gap: 6px; }
+  .nav-inner { overflow-x: auto; flex-wrap: nowrap; }
+  .nav-link { white-space: nowrap; }
+  .data-table { font-size: 13px; }
+  .data-table th, .data-table td { padding: 6px 6px; }
+  .release-list li { flex-wrap: wrap; }
+}
